@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react'
-import { TrendingUp, TrendingDown, BarChart3, Bell, DollarSign } from 'lucide-react'
+import { TrendingUp, BarChart3, Bell, DollarSign } from 'lucide-react'
 import { useAuth } from '@/contexts/AuthContext'
 import { supabase } from '@/lib/supabase'
 import { formatCurrency, formatPercentage } from '@/lib/utils'
